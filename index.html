@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sunrise</title>
+    <link rel="stylesheet" href="style.css" />
+    <script src="./app.js" defer></script>
+  </head>
+  <body>
+    <main>
+      <section id="sun-dial">
+        <article id="sun-container">
+          <div id="sun"></div>
+        </article>
+        <article id="moon-container">
+          <div id="moon"></div>
+        </article>
+        <article id="ground"></article>
+      </section>
+      <section id="controller">
+        <article id="icon-container">
+          <img
+            src="./assets/sunrise-fill-svgrepo-com.svg"
+            alt="sunrise"
+            width="48"
+            height="48"
+          /><img
+            src="./assets/sunset-svgrepo-com.svg"
+            alt="sunset"
+            width="48"
+            height="48"
+          /><img
+            src="./assets/moonrise-svgrepo-com.svg"
+            alt="moon rising"
+            width="48"
+            height="48"
+          /><img
+            src="./assets/moonset-svgrepo-com.svg"
+            alt="moon setting"
+            width="48"
+            height="48"
+          />
+        </article>
+        <article id="slider-container">
+          <input type="range" name="day-position" id="day-dial" value="0" />
+        </article>
+      </section>
+    </main>
+  </body>
+</html>
