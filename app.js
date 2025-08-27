@@ -3,10 +3,11 @@ const moonElement = document.getElementById("moon");
 const sunContainer = document.getElementById("sun-container");
 const moonContainer = document.getElementById("moon-container");
 const slider = document.getElementById("day-dial");
-const backgroundElement = document.getElementById("sun-dial");
+const dayGradient = document.querySelector(".day");
+const nightGradient = document.querySelector(".night");
 
-let sunPosition = Number(sunElement.style.rotate);
-let moonPosition = Number(moonElement.style.rotate);
+let sunPosition = parseInt(sunElement.style.rotate);
+let moonPosition = parseInt(moonElement.style.rotate);
 
 // start rotation position for containers: -40deg
 // end position: 230deg
@@ -44,5 +45,14 @@ slider.addEventListener("input", () => {
     const rawRotation = -60 + ((sliderValue - 45) / 45) * 300;
     moonPosition = rawRotation;
     moonContainer.style.transform = `rotate(${moonPosition}deg)`;
+  }
+
+  // for background
+  if (sliderValue > 12 && sliderValue < 50) {
+    dayGradient.style.opacity = 1;
+    nightGradient.style.opacity = 0;
+  } else {
+    dayGradient.style.opacity = 0;
+    nightGradient.style.opacity = 1;
   }
 });
